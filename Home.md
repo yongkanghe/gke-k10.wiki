@@ -1,1 +1,10 @@
-Welcome to the gke-k10 wiki!
+It is challenging to create a GKE cluster from Google Cloud if you are not family. This script based automation allows you to build a Kasten K10 demo environment running on GKE. Below tasks will be automatically completed within 10 minutes. Typically, the environment will be ready to go in about 6 minutes. 
+
+1. Create a GKE Cluster from CLI
+2. Install Kasten K10
+3. Create a location profile
+4. Deploy a Postgres database
+5. Create a backup policy
+6. Kick off an on-demand backup job
+
+
